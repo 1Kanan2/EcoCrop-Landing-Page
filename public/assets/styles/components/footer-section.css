@@ -1,0 +1,166 @@
+/*
+SECCIÓN
+    PIE DE PÁGINA
+*/
+
+.footer {
+    width: 100%;
+    height: auto;
+    margin-top: 120px;
+    background-color: #fff;
+    padding: 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-column {
+    flex: 1;
+    padding: 0 20px;
+    color: #0008;
+}
+
+.footer-column p {
+    padding-top: 10px;
+}
+
+.footer-logo {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+.footer-column h3 {
+    margin-bottom: 20px;
+    color: #0009;
+    user-select: none;
+}
+
+.footer-column ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 15px;
+}
+
+.footer-column a {
+    text-decoration: none;
+    color: #0007;
+}
+
+.footer-column a:hover {
+    text-decoration: underline;
+}
+
+.footer-column .social-media a:hover {
+    text-decoration: none;
+}
+
+.fa-brands {
+    padding-right: 8px;
+    transition: .2s;
+}
+
+.lk-fa:hover {
+    color: #0b86ee;
+}
+
+.lk-ig:hover {
+    color: rgb(214, 112, 254);
+}
+
+.lk-tw:hover {
+    color: #888;
+}
+
+.lk-yt:hover {
+    color: rgb(242, 61, 61);
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    color: #0007;
+    user-select: none;
+    border-top: 1px solid #0001;
+}
+
+/* Media Queries para diseño responsive */
+@media screen and (max-width: 1110px) {
+    .footer {
+        margin-top: 60px;
+        padding: 20px 15px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+
+    .footer-column {
+        padding: 20px 0;
+        text-align: center;
+        border-bottom: 1px solid #0001;
+    }
+
+    .footer-column:last-child {
+        border-bottom: none;
+    }
+
+    .footer-logo {
+        width: 80px;
+        margin: 0 auto 10px;
+    }
+
+    .footer-column h3 {
+        margin: 10px 0;
+        font-size: 1.2em;
+    }
+
+    .footer-column ul li {
+        margin-bottom: 12px;
+    }
+
+    .footer-column p {
+        padding-top: 5px;
+    }
+
+    .social-media {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .social-media li {
+        margin: 5px 10px;
+    }
+
+    .footer-bottom {
+        margin-top: 20px;
+        font-size: 0.9em;
+    }
+}
+
+/* Ajustes adicionales para pantallas muy pequeñas */
+@media screen and (max-width: 480px) {
+    .footer {
+        padding: 15px 10px;
+    }
+
+    .footer-column {
+        padding: 15px 0;
+    }
+
+    .social-media {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .social-media li {
+        margin: 5px 0;
+    }
+}
